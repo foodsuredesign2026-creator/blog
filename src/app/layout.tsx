@@ -1,0 +1,3 @@
+import type {Metadata} from "next"; import Header from "@/components/Header"; import Footer from "@/components/Footer"; import "./globals.css";
+export const metadata:Metadata={title:{default:"Flavor Catalyst | Blogs & Insights",template:"%s | Flavor Catalyst"},description:"Explore food innovation, flavour development, ingredients and food industry insights from Flavor Catalyst.",metadataBase:new URL(process.env.SITE_URL||"https://flavorcatalyst.com")};
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body><Header/>{children}<Footer/></body></html>;}

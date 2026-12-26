@@ -1,0 +1,1 @@
+import Link from "next/link"; export default function NotFound(){return <main className="section container"><div className="empty-state"><h1>Article not found</h1><p>This article may have been moved or is no longer available.</p><Link href="/blogs" className="button button--orange">Back to blogs</Link></div></main>;}

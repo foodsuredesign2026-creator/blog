@@ -1,0 +1,1 @@
+import type { NextConfig } from "next"; const nextConfig: NextConfig = { images: { remotePatterns: [{ protocol: "https", hostname: "flavorcatalyst.com" }, { protocol: "https", hostname: "www.flavorcatalyst.com" }] } }; export default nextConfig;

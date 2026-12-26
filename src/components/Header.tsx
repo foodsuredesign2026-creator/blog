@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function Header(){return <header className="site-header"><div className="site-header__inner"><Link href="/" className="brand"><span className="brand__mark">FC</span><span className="brand__name">FLAVOR<span> CATALYST</span></span></Link><nav className="main-nav"><Link href="/">Home</Link><Link href="/blogs">Blogs</Link><a href="https://flavorcatalyst.com/" target="_blank" rel="noreferrer">Main Website ↗</a></nav></div></header>;}

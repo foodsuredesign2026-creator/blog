@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function Footer(){return <footer className="site-footer"><div className="footer-inner"><div><Link href="/" className="footer-brand">FLAVOR CATALYST</Link><p>Ideas, ingredients and innovation shaping the future of food.</p></div><div className="footer-links"><Link href="/blogs">Explore Blogs</Link><a href="https://flavorcatalyst.com/" target="_blank" rel="noreferrer">Visit Website ↗</a></div></div><div className="footer-bottom">© {new Date().getFullYear()} Flavor Catalyst. All rights reserved.</div></footer>;}
